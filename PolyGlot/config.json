@@ -1,0 +1,17 @@
+{
+    "title": "Raven Launcher - Version ",
+    "size": "700x400",
+    "c_title": "Carrier Pigeon - Version ",
+    "c_size": "500x400",
+    "r_title": "Control Room - Version ",
+    "r_size": "350x400",
+    "l_title": "Changelogs - Version ",
+    "l_size": "700x400",
+    "server_ip": "127.0.0.1",
+    "port": "5555",
+    "user": "nah",
+    "local_ver": "0.9",
+    "true_id": "#CBCED8",
+    "activity": "Configs",
+    "online": false
+}

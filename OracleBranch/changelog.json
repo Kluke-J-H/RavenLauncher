@@ -1,0 +1,40 @@
+{
+  "type": "changelog",
+  "payload": {
+    "1.0": [
+      "• Fixed Activity Tracker; may still be issues that occur with extended use !!",
+      "• Copied dev branch and made a user-based fork.",
+      "• Packaged all APIs / Libraries along with python, for easier startup.",
+      "• Added 'The Raven' to Carrier Pigeon.",
+      "• Added Network Configurator.",
+      "• Added Server ID Configs, Added Quick Local Host (QLH Raptor).",
+      "• Added YouTube WebViewer so Andy can plug his channel.",
+      "• Added links to Carrier Pigeon for the same reason.",
+      "• Created a Server on the Oracle VPS, may allow WAN connections.",
+      "• Added Suggestions Page.",
+      "• Created a framework to expose Homelabbed applications to the client.",
+      "• Was enlightened"
+
+    ],
+    "0.9": [
+      "• Fixed encoding errors centered around '•'.",
+      "• Added animated text to all applicable client additions, excluding Carrier Pigeon.",
+      "• General bug fixes."
+    ],
+    "0.8": [
+      "• Added New and improved formatting to Changelog.",
+      "• Added Activity Tracker - Needs some more adjustments !!",
+      "• Fixed Pathing issues when launching client outside of pycharm."
+    ],
+    "0.7": [
+      "• Turned server packet format from string to json for easier expansion.",
+      "• Added animated text to client homepage.",
+      "• Added a sleek new icon for the launcher."
+    ],
+    "0.6": [
+      "• Added 'Control Room', used for changelogs and something TBD.",
+      "• Redid the buttons on the launcher menu.",
+      "• Added Changelogs, starting at 0.6 because I feel that is an adequate version"
+    ]
+  }
+}
